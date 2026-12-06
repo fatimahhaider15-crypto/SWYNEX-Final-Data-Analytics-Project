@@ -1,0 +1,601 @@
+row_id,order_id,order_date,customer_id,customer_segment,region,category,sub_category,quantity,unit_price,discount_pct,shipping_cost,payment_method,returned
+1,ORD-20251001,2025-05-10,CUST-156,Consumer,"West","Electronics","Smart Peripherals",1,73.86,0,12.74,"Digital Wallet",false
+2,ORD-20251002,2025-03-28,CUST-130,Consumer,"North","Apparel","Footwear",2,147.62,0,16.42,"Bank Transfer",true
+3,ORD-20251003,2025-12-11,CUST-156,Small Business,"North","Apparel","Outerwear",3,157.16,0,18.6,"Bank Transfer",false
+4,ORD-20251004,2025-09-27,CUST-278,Small Business,"West","Accessories","Laptop Sleeves",1,41.39,0,12.82,"Card",false
+5,ORD-20251005,2025-12-20,CUST-158,,"South","Accessories","Travel Packs",1,116.01,10,16.96,"Card",false
+6,ORD-20251006,15/06/2025,CUST-271,Corporate,"South","Home & Office","Standing Desks",3,563.57,25,22.74,"Cash on Delivery",false
+7,ORD-20251007,2025-03-14,CUST-241,Small Business,"South","Apparel","Footwear",3,126.11,10,23.21,"Digital Wallet",false
+8,ORD-20251008,2025-05-03,CUST-190,Consumer,"North","Home & Office","Ergonomic Seating",2,270.01,15,18.26,"Bank Transfer",false
+9,ORD-20251009,2025-05-12,CUST-205,Small Business,"West","Apparel","Outerwear",3,129.27,0,16.88,"Card",false
+10,ORD-20251010,2025-07-01,CUST-211,Corporate,"WEST ","Home & Office","Desk Lighting",5,65.68,0,22,"Card",false
+11,ORD-20251011,2025-01-03,CUST-290,Consumer,"North","Electronics","Monitors & Displays",3,354.54,10,17.18,"Digital Wallet",false
+12,ORD-20251012,2025-09-05,CUST-117,Small Business,"East","Electronics","Monitors & Displays",2,306.99,0,15.32,"Bank Transfer",false
+13,ORD-20251013,2025-08-03,CUST-126,Small Business,"West","Home & Office","Standing Desks",2,478.19,0,17.37,"Card",false
+14,ORD-20251013,2025-08-03,CUST-126,Small Business,"West","Home & Office","Standing Desks",2,478.19,0,17.37,"Card",false
+15,ORD-20251014,2025-07-26,CUST-202,Corporate,"South","Apparel","Activewear",4,66.59,15,25.59,"Cash on Delivery",false
+16,ORD-20251015,2025-05-03,CUST-190,Small Business,"East","Electronics","Monitors & Displays",3,417.47,0,17.58,"Card",false
+17,ORD-20251016,2025-11-12,CUST-105,Consumer,"South","Electronics","Smart Peripherals",2,106.58,15,20.1,"Cash on Delivery",false
+18,ORD-20251017,2025-11-25,CUST-272,Consumer,"North","Home & Office","Desk Lighting",2,77.96,20,17.99,"Card",false
+19,ORD-20251018,2025-04-19,CUST-115,Corporate,"South","Electronics","Wireless Audio",3,167.16,15,22.96,"Card",false
+20,ORD-20251019,2025-02-26,CUST-259,Consumer,"North","Electronics","Monitors & Displays",1,324.02,0,14.8,"Card",false
+21,ORD-20251020,2025-11-22,CUST-237,Consumer,"South","Electronics","Monitors & Displays",3,391.38,10,25.69,"Bank Transfer",false
+22,ORD-20251021,2025-01-11,CUST-159,Consumer,"North","Electronics","Monitors & Displays",2,450.37,0,15.34,"Bank Transfer",false
+23,ORD-20251022,2025-10-19,CUST-275,Consumer,"West","Apparel","Activewear",3,38.86,15,19.72,"Bank Transfer",false
+24,ORD-20251023,2025-07-04,CUST-191,Corporate,"North","Electronics","Wireless Audio",3,152.24,0,20.52,"Card",false
+25,ORD-20251024,2025-09-14,CUST-255,Corporate,"North","Electronics","Smart Peripherals",3,45.25,0,18.49,"Bank Transfer",false
+26,ORD-20251025,2025-07-19,CUST-133,Corporate,"West","Home & Office","Ergonomic Seating",3,253.29,0,20.67,"Bank Transfer",false
+27,ORD-20251026,2025-04-05,CUST-278,Consumer,"South","Accessories","Travel Packs",2,111.32,10,20.34,"Card",false
+28,ORD-20251027,2025-08-17,CUST-160,Consumer,"West","Home & Office","Desk Lighting",2,110,0,15,"Digital Wallet",false
+29,ORD-20251028,2025-04-02,CUST-285,Consumer,"West","Home & Office","Desk Lighting",2,46.98,10,14.66,"Card",false
+30,ORD-20251029,2025-03-16,CUST-175,Consumer,"West","Apparel","Outerwear",3,119.59,10,18.1,"Bank Transfer",false
+31,ORD-20251030,2025-07-28,CUST-263,Consumer,"South","Apparel","Activewear",2,58.07,15,20.33,"Bank Transfer",false
+32,ORD-20251031,2025-05-27,CUST-137,Consumer,"West","Home & Office","Standing Desks",1,350.25,0,12.03,"Digital Wallet",false
+33,ORD-20251032,2025-05-19,CUST-177,Consumer,"West","Apparel","Footwear",2,65.82,0,15.75,"Bank Transfer",false
+34,ORD-20251033,2025-04-25,CUST-179,Small Business,"East","Electronics","Smart Peripherals",2,147.8,0,16.82,"Digital Wallet",false
+35,ORD-20251034,2025-06-18,CUST-285,Consumer,"North","Apparel","Footwear",2,111.91,,14.93,"Card",false
+36,ORD-20251035,2025-03-04,CUST-108,Corporate,"West","Electronics","Wireless Audio",3,180.59,0,16.84,"Digital Wallet",false
+37,ORD-20251034,2025-06-18,CUST-285,Consumer,"North","Apparel","Footwear",2,111.91,,14.93,"Card",false
+38,ORD-20251036,2025-09-20,CUST-282,Consumer,"East","Home & Office","Standing Desks",2,532.37,10,15.97,"Card",false
+39,ORD-20251037,2025-12-16,CUST-177,Consumer,"East","Home & Office","Ergonomic Seating",3,285.21,15,19.74,"Card",false
+40,ORD-20251038,2025-06-12,CUST-277,Consumer,"South","Electronics","Smart Peripherals",2,150.55,25,20.89,"Card",false
+41,ORD-20251039,2025-08-08,CUST-258,Small Business,"North","Apparel","Outerwear",2,77.87,0,16.81,"Digital Wallet",false
+42,ORD-20251040,2025-11-13,CUST-112,Consumer,"West","Accessories","USB-C Hubs",3,40.98,10,19.7,"Card",false
+43,ORD-20251041,2025-05-27,CUST-160,Consumer,"West","Electronics","Wireless Audio",1,179.63,0,15.88,"Bank Transfer",false
+44,ORD-20251042,2025-10-24,CUST-241,Consumer,"North","Electronics","Wireless Audio",1,116.48,15,11.97,"Digital Wallet",false
+45,ORD-20251043,15/09/2025,CUST-173,Consumer,"North","Accessories","Laptop Sleeves",1,62.96,0,14.71,"Card",false
+46,ORD-20251044,2025-05-24,CUST-188,Small Business,"West","Accessories","Travel Packs",2,83.36,15,14.64,"Bank Transfer",false
+47,ORD-20251045,2025-05-16,CUST-258,Consumer,"South","Home & Office","Ergonomic Seating",3,382.56,25,24.31,"Card",false
+48,ORD-20251046,2025-08-21,CUST-213,Corporate,"West","Electronics","Monitors & Displays",2,263.02,10,17.89,"Digital Wallet",false
+49,ORD-20251047,2025-09-25,CUST-105,Corporate,"East","Apparel","Outerwear",5,143.76,0,25.22,"Digital Wallet",false
+50,ORD-20251048,2025-06-25,CUST-170,Corporate,"South","Home & Office","Desk Lighting",1,76.76,15,19.58,"Digital Wallet",false
+51,ORD-20251049,2025-03-20,CUST-113,Consumer,"West","Home & Office","Standing Desks",-2,530.09,10,17.44,"Bank Transfer",false
+52,ORD-20251050,2025-11-25,CUST-153,Corporate,"North","Home & Office","Ergonomic Seating",2,304.31,20,14.32,"Bank Transfer",false
+53,ORD-20251051,2025-07-01,CUST-101,Small Business,"South","Accessories","Laptop Sleeves",2,28.43,25,20.92,"Card",false
+54,ORD-20251052,2025-10-03,CUST-271,Consumer,"West","Apparel","Footwear",3,139.53,0,18.07,"Digital Wallet",false
+55,ORD-20251053,2025-11-23,CUST-158,Small Business," north ","Electronics","Wireless Audio",2,172.28,10,15.9,"Card",false
+56,ORD-20251054,2025-07-24,CUST-271,Consumer,"South","Electronics","Wireless Audio",1,181.28,15,19.6,"Cash on Delivery",false
+57,ORD-20251055,2025-06-02,CUST-213,Corporate,"North","Accessories","Laptop Sleeves",4,49.39,15,19.4,"Digital Wallet",false
+58,ORD-20251056,2025-10-03,CUST-282,Corporate,"West","Electronics","Smart Peripherals",3,119.8,10,17.72,"Card",false
+59,ORD-20251057,2025-08-19,CUST-273,Consumer,"East","Electronics","Smart Peripherals",3,59.3,10,17.34,"Bank Transfer",false
+60,ORD-20251058,2025-05-05,CUST-280,Consumer,"South","Electronics","Smart Peripherals",3,139.13,15,24.2,"Digital Wallet",false
+61,ORD-20251059,2025-07-02,CUST-155,Consumer,"South","Home & Office","Standing Desks",2,291.71,10,23,"Card",false
+62,ORD-20251057,2025-08-19,CUST-273,Consumer,"East","Electronics","Smart Peripherals",3,59.3,10,17.34,"Bank Transfer",false
+63,ORD-20251060,2025-06-13,CUST-295,Corporate,"East","Home & Office","Desk Lighting",2,92.32,0,17.69,"Card",false
+64,ORD-20251061,2025-11-19,CUST-239,Consumer,"South","Accessories","USB-C Hubs",3,79.25,15,24.52,"Card",false
+65,ORD-20251062,2025-12-07,CUST-175,Corporate,"East","Electronics","Wireless Audio",2,174.59,0,17.73,"Card",false
+66,ORD-20251063,2025-02-17,CUST-184,Consumer,"West","Electronics","Monitors & Displays",3,461.13,10,,"Card",false
+67,ORD-20251064,2025-12-06,CUST-233,Consumer,"North","Accessories","USB-C Hubs",2,77.62,10,17.86,"Digital Wallet",false
+68,ORD-20251065,2025-11-18,CUST-247,Consumer,"East","Home & Office","Ergonomic Seating",3,329.6,10,18.36,"Bank Transfer",false
+69,ORD-20251066,2025-12-05,CUST-264,Corporate,"West","Electronics","Wireless Audio",5,100.16,0,23.67,"Card",false
+70,ORD-20251067,2025-10-11,CUST-112,Corporate,"North","Electronics","Wireless Audio",2,154.86,15,15.54,"Card",false
+71,ORD-20251068,2025-08-22,CUST-194,Corporate,"North","Home & Office","Standing Desks",2,647.94,0,16.46,"Card",false
+72,ORD-20251069,2025-06-15,CUST-137,Corporate,"West","Accessories","Laptop Sleeves",3,55.19,0,16.83,"Card",false
+73,ORD-20251070,2025-05-21,CUST-114,Consumer,"South","Home & Office","Desk Lighting",3,44.19,15,23.05,"Bank Transfer",false
+74,ORD-20251071,2025-11-08,CUST-270,Consumer,"North","Apparel","Outerwear",3,89.96,20,17.72,"Digital Wallet",true
+75,ORD-20251072,2025-08-08,CUST-117,Consumer,"North","Accessories","USB-C Hubs",2,81.57,10,16.4,"Card",false
+76,ORD-20251073,2025-07-14,CUST-187,Corporate,"West","Electronics","Smart Peripherals",2,119.17,0,18.16,"Bank Transfer",false
+77,ORD-20251074,2025-12-08,CUST-199,Small Business,"North","Accessories","Travel Packs",1,119.37,0,14.58,"Card",false
+78,ORD-20251075,2025-07-13,CUST-132,Corporate,"East","Accessories","Laptop Sleeves",4,50.04,15,22.79,"Card",false
+79,ORD-20251076,2025-12-07,CUST-228,Corporate,"North","Accessories","Laptop Sleeves",1,41.67,0,13.91,"Bank Transfer",false
+80,ORD-20251077,2025-09-18,CUST-225,Corporate,"East","Accessories","Laptop Sleeves",1,48.51,0,12.53,"Card",false
+81,ORD-20251078,2025-12-09,CUST-273,Small Business,"South","Electronics","Smart Peripherals",2,70.47,15,21.48,"Digital Wallet",false
+82,ORD-20251079,2025-09-22,CUST-263,Consumer,"South","Home & Office","Standing Desks",2,460.16,10,19.95,"Cash on Delivery",false
+83,ORD-20251080,04/11/2025,CUST-167,Corporate,"North","Electronics","Wireless Audio",2,169.16,10,15.27,"Card",false
+84,ORD-20251081,2025-12-13,CUST-222,Small Business,"West","Accessories","Laptop Sleeves",1,33.37,15,12.59,"Digital Wallet",false
+85,ORD-20251082,2025-09-01,CUST-209,Corporate,"North","Accessories","Travel Packs",4,108.88,0,21.79,"Card",false
+86,ORD-20251083,2025-08-28,CUST-218,Consumer,"East","Electronics","Smart Peripherals",3,55.53,15,19.16,"Digital Wallet",false
+87,ORD-20251084,2025-08-19,CUST-276,Corporate,"South","Electronics","Smart Peripherals",1,108.68,10,17.29,"Bank Transfer",false
+88,ORD-20251085,2025-12-26,CUST-212,Consumer,"South","Electronics","Wireless Audio",2,235.8,10,19.35,"Card",false
+89,ORD-20251086,2025-03-05,CUST-258,Consumer,"South","Home & Office","Standing Desks",2,332.66,10,21.91,"Card",false
+90,ORD-20251087,2025-04-16,CUST-258,Small Business,"North","Electronics","Monitors & Displays",2,237.01,10,18.09,"Bank Transfer",false
+91,ORD-20251088,2025-09-25,CUST-118,Consumer,"North","Home & Office","Standing Desks",2,645.86,10,15.75,"Digital Wallet",false
+92,ORD-20251089,2025-09-21,CUST-285,Corporate,"West","Accessories","USB-C Hubs",4,40.33,10,19.98,"Digital Wallet",false
+93,ORD-20251090,2025-05-06,CUST-178,Consumer,"North","Electronics","Smart Peripherals",3,111,15,17.15,"Digital Wallet",false
+94,ORD-20251091,2025-09-04,CUST-175,Small Business,"North","Home & Office","Desk Lighting",3,110.24,0,18.62,"Digital Wallet",false
+95,ORD-20251092,2025-06-04,CUST-281,,"West","Electronics","Smart Peripherals",1,55.76,10,14.56,"Bank Transfer",false
+96,ORD-20251089,2025-09-21,CUST-285,Corporate,"West","Accessories","USB-C Hubs",4,40.33,10,19.98,"Digital Wallet",false
+97,ORD-20251093,2025-02-16,CUST-101,Corporate,"North","Electronics","Smart Peripherals",4,61.7,0,22.08,"Digital Wallet",false
+98,ORD-20251094,2025-06-15,CUST-254,Consumer,"North","Electronics","Smart Peripherals",1,90.99,10,15.21,"Card",false
+99,ORD-20251095,2025-05-15,CUST-105,Consumer,"South","Home & Office","Ergonomic Seating",2,376.5,10,22.02,"Card",false
+100,ORD-20251096,2025-10-22,CUST-131,Corporate,"NORTH ","Home & Office","Desk Lighting",2,104.26,10,15.01,"Bank Transfer",false
+101,ORD-20251097,2025-07-01,CUST-172,Small Business,"South","Electronics","Monitors & Displays",1,227.77,25,17.68,"Cash on Delivery",false
+102,ORD-20251098,2025-05-25,CUST-257,Corporate,"West","Home & Office","Desk Lighting",4,115.05,10,20.08,"Bank Transfer",false
+103,ORD-20251099,2025-08-23,CUST-180,Corporate,"South","Electronics","Smart Peripherals",3,124.48,25,23.14,"Digital Wallet",false
+104,ORD-20251100,2025-10-17,CUST-250,Consumer,"West","Accessories","Laptop Sleeves",2,55.81,10,16.98,"Digital Wallet",false
+105,ORD-20251101,2025-04-28,CUST-133,Consumer,"West","Accessories","Travel Packs",3,132.59,0,19.8,"Digital Wallet",false
+106,ORD-20251102,2025-08-08,CUST-145,Consumer,"South","Home & Office","Standing Desks",2,334,15,21.21,"Card",false
+107,ORD-20251103,2025-12-13,CUST-286,Consumer,"East","Apparel","Footwear",1,128.43,0,15.67,"Card",true
+108,ORD-20251104,2025-03-27,CUST-254,Corporate,"East","Apparel","Activewear",3,71.71,10,18.29,"Digital Wallet",false
+109,ORD-20251105,2025-12-22,CUST-268,Small Business,"West","Home & Office","Desk Lighting",2,77.47,0,14.53,"Card",false
+110,ORD-20251106,2025-11-23,CUST-267,Corporate,"North","Electronics","Monitors & Displays",5,363.97,10,21.61,"Card",false
+111,ORD-20251107,2025-11-09,CUST-125,Consumer,"North","Apparel","Outerwear",1,176,10,15.62,"Digital Wallet",false
+112,ORD-20251108,2025-10-11,CUST-217,Consumer,"West","Home & Office","Standing Desks",1,632.83,0,13.94,"Digital Wallet",false
+113,ORD-20251109,2025-05-02,CUST-272,Corporate,"East","Electronics","Wireless Audio",4,155.23,10,21.04,"Digital Wallet",false
+114,ORD-20251110,2025-05-08,CUST-114,Consumer,"East","Electronics","Monitors & Displays",3,353.86,15,18.48,"Card",false
+115,ORD-20251111,2025-02-20,CUST-259,Corporate,"East","Electronics","Smart Peripherals",2,92.78,15,16.56,"Bank Transfer",false
+116,ORD-20251112,2025-11-12,CUST-110,Consumer,"North","Accessories","Laptop Sleeves",2,31.47,20,14.44,"Digital Wallet",false
+117,ORD-20251113,2025-02-21,CUST-173,Corporate,"North","Accessories","Travel Packs",1,119.93,10,13.43,"Card",false
+118,ORD-20251114,2025-05-06,CUST-250,Small Business,"East","Apparel","Footwear",2,94.45,10,14.52,"Digital Wallet",false
+119,ORD-20251115,2025-07-22,CUST-273,Consumer,"North","Home & Office","Desk Lighting",2,99.28,0,17,"Digital Wallet",false
+120,ORD-20251111,2025-02-20,CUST-259,Corporate,"East","Electronics","Smart Peripherals",2,92.78,15,16.56,"Bank Transfer",false
+121,ORD-20251116,2025-10-03,CUST-125,Corporate,"North","Electronics","Monitors & Displays",2,312.55,0,15.41,"Digital Wallet",false
+122,ORD-20251117,06/04/2025,CUST-276,Consumer,"East","Electronics","Smart Peripherals",2,62.07,0,17.15,"Digital Wallet",false
+123,ORD-20251118,2025-09-18,CUST-112,Corporate,"East","Home & Office","Standing Desks",1,463.82,0,14.09,"Bank Transfer",false
+124,ORD-20251119,2025-06-18,CUST-290,Consumer,"South","Apparel","Activewear",1,41.67,15,19.89,"Cash on Delivery",false
+125,ORD-20251120,2025-10-07,CUST-164,Corporate,"East","Electronics","Wireless Audio",4,126.52,0,20.66,"Digital Wallet",false
+126,ORD-20251121,2025-06-21,CUST-102,Consumer,"East","Accessories","Travel Packs",3,104.1,,18.39,"Bank Transfer",false
+127,ORD-20251122,2025-06-03,CUST-178,Small Business,"East","Home & Office","Ergonomic Seating",1,315.38,10,12.45,"Card",false
+128,ORD-20251123,2025-04-22,CUST-215,Consumer,"North","Home & Office","Standing Desks",1,370.46,10,12.77,"Bank Transfer",false
+129,ORD-20251124,2025-03-12,CUST-223,Corporate,"East","Electronics","Smart Peripherals",4,73.08,15,19.44,"Digital Wallet",false
+130,ORD-20251125,2025-02-01,CUST-182,Consumer,"North","Electronics","Smart Peripherals",1,156.17,10,14.29,"Bank Transfer",false
+131,ORD-20251126,2025-11-17,CUST-136,Corporate,"South","Electronics","Smart Peripherals",1,78.86,10,20.55,"Card",false
+132,ORD-20251127,2025-08-22,CUST-292,Consumer,"North","Home & Office","Standing Desks",3,635.01,10,19.92,"Bank Transfer",false
+133,ORD-20251128,2025-05-23,CUST-295,Corporate,"West","Accessories","Laptop Sleeves",1,34.27,0,15.1,"Digital Wallet",false
+134,ORD-20251129,2025-01-16,CUST-292,Consumer,"West","Accessories","Travel Packs",1,97.46,10,12.5,"Card",false
+135,ORD-20251130,2025-07-10,CUST-273,Corporate,"North","Home & Office","Standing Desks",4,288.8,15,22.19,"Digital Wallet",false
+136,ORD-20251131,2025-02-21,CUST-120,Small Business,"South","Accessories","Laptop Sleeves",1,64.48,25,19.04,"Card",false
+137,ORD-20251132,2025-12-18,CUST-221,Consumer,"North","Home & Office","Ergonomic Seating",2,309.39,0,16.28,"Bank Transfer",false
+138,ORD-20251133,2025-02-05,CUST-131,Consumer,"South","Apparel","Activewear",2,9999.99,25,20,"Digital Wallet",false
+139,ORD-20251134,2025-09-17,CUST-113,Consumer,"North","Accessories","USB-C Hubs",1,49.11,15,15.64,"Digital Wallet",false
+140,ORD-20251135,2025-02-25,CUST-142,Consumer,"West","Electronics","Smart Peripherals",1,122.7,10,15,"Card",false
+141,ORD-20251136,2025-07-05,CUST-157,Consumer,"East","Electronics","Smart Peripherals",2,63.8,0,16.04,"Digital Wallet",false
+142,ORD-20251137,2025-06-23,CUST-278,Corporate,"South","Home & Office","Standing Desks",3,600.98,25,21.93,"Cash on Delivery",false
+143,ORD-20251138,2025-09-03,CUST-107,Consumer,"East","Electronics","Smart Peripherals",1,157.06,10,14.78,"Bank Transfer",false
+144,ORD-20251139,2025-05-06,CUST-255,Consumer," west ","Electronics","Wireless Audio",1,175.24,10,15.4,"Digital Wallet",false
+145,ORD-20251140,2025-08-28,CUST-218,Corporate,"North","Accessories","Travel Packs",3,132.3,10,18.93,"Card",false
+146,ORD-20251141,2025-04-12,CUST-203,Corporate,"South","Accessories","USB-C Hubs",5,86.9,25,27.51,"Card",false
+147,ORD-20251142,2025-05-12,CUST-136,Corporate,"West","Home & Office","Desk Lighting",5,69.28,15,24.76,"Card",false
+148,ORD-20251143,2025-06-07,CUST-131,Corporate,"West","Accessories","USB-C Hubs",1,43.3,0,12.23,"Bank Transfer",false
+149,ORD-20251144,2025-09-04,CUST-193,Small Business,"North","Accessories","Travel Packs",2,110.35,0,16.99,"Digital Wallet",false
+150,ORD-20251145,2025-04-11,CUST-168,Consumer,"East","Apparel","Footwear",2,153.26,0,17.01,"Digital Wallet",false
+151,ORD-20251146,2025-06-19,CUST-182,Consumer,"East","Accessories","Laptop Sleeves",3,41.26,15,17.6,"Card",false
+152,ORD-20251147,2025-12-09,CUST-170,Consumer,"North","Electronics","Wireless Audio",2,208.39,0,18.2,"Card",false
+153,ORD-20251148,2025-01-12,CUST-128,Corporate,"West","Home & Office","Ergonomic Seating",3,217.67,0,16.91,"Bank Transfer",false
+154,ORD-20251143,2025-06-07,CUST-131,Corporate,"West","Accessories","USB-C Hubs",1,43.3,0,12.23,"Bank Transfer",false
+155,ORD-20251149,2025-04-09,CUST-200,Corporate,"South","Electronics","Wireless Audio",4,106.1,10,24.49,"Cash on Delivery",false
+156,ORD-20251150,2025-11-01,CUST-178,Consumer,"East","Apparel","Outerwear",3,168.77,10,,"Bank Transfer",false
+157,ORD-20251151,2025-07-14,CUST-118,Consumer,"West","Electronics","Smart Peripherals",1,119.77,0,14.43,"Digital Wallet",false
+158,ORD-20251152,2025-02-19,CUST-238,Consumer,"East","Home & Office","Desk Lighting",2,44.04,0,16.78,"Card",false
+159,ORD-20251153,2025-10-03,CUST-149,Consumer,"East","Accessories","Laptop Sleeves",3,40.68,0,16.78,"Bank Transfer",false
+160,ORD-20251154,15/02/2025,CUST-246,Small Business,"West","Accessories","Travel Packs",3,88.25,0,19.5,"Card",false
+161,ORD-20251155,2025-12-15,CUST-247,Consumer,"North","Home & Office","Desk Lighting",2,61.93,15,17.74,"Digital Wallet",false
+162,ORD-20251156,2025-09-18,CUST-130,Consumer,"South","Electronics","Smart Peripherals",3,95.63,10,23.13,"Bank Transfer",false
+163,ORD-20251157,2025-09-28,CUST-199,Small Business,"East","Accessories","Travel Packs",3,114.39,15,16.92,"Bank Transfer",false
+164,ORD-20251158,2025-09-17,CUST-231,Consumer,"North","Accessories","Laptop Sleeves",2,28.92,10,14.39,"Digital Wallet",false
+165,ORD-20251159,2025-05-24,CUST-148,Corporate,"West","Accessories","Travel Packs",1,71.93,10,15.12,"Digital Wallet",false
+166,ORD-20251160,2025-01-24,CUST-261,Small Business,"North","Apparel","Footwear",2,143.26,0,16.68,"Digital Wallet",false
+167,ORD-20251161,2025-06-21,CUST-173,Consumer,"East","Electronics","Monitors & Displays",2,229.75,15,14.31,"Card",false
+168,ORD-20251162,2025-03-25,CUST-112,Consumer,"West","Home & Office","Ergonomic Seating",2,331.75,0,16.69,"Digital Wallet",false
+169,ORD-20251163,2025-05-17,CUST-269,Corporate,"South","Electronics","Monitors & Displays",4,232.33,10,24.69,"Digital Wallet",false
+170,ORD-20251164,2025-03-03,CUST-259,Small Business,"North","Electronics","Wireless Audio",3,195.75,0,19.41,"Digital Wallet",false
+171,ORD-20251165,2025-10-23,CUST-214,Consumer,"West","Accessories","Travel Packs",1,126.1,15,15.05,"Bank Transfer",false
+172,ORD-20251166,2025-05-06,CUST-171,Consumer,"East","Electronics","Monitors & Displays",2,521.84,10,17.67,"Digital Wallet",false
+173,ORD-20251167,2025-11-03,CUST-246,Consumer,"North","Home & Office","Desk Lighting",3,52.81,10,19.96,"Bank Transfer",false
+174,ORD-20251168,2025-08-13,CUST-137,Consumer,"West","Home & Office","Standing Desks",3,568.98,15,18.05,"Digital Wallet",false
+175,ORD-20251169,2025-06-09,CUST-202,Corporate,"South","Apparel","Activewear",4,72.02,25,26.64,"Cash on Delivery",true
+176,ORD-20251170,2025-09-17,CUST-289,Small Business,"North","Home & Office","Standing Desks",1,548.61,10,13.3,"Card",false
+177,ORD-20251171,2025-12-12,CUST-259,Small Business,"South","Apparel","Outerwear",3,91.87,15,23.67,"Cash on Delivery",true
+178,ORD-20251172,2025-07-15,CUST-288,Consumer,"West","Electronics","Monitors & Displays",3,384.93,10,19.24,"Card",false
+179,ORD-20251173,2025-01-07,CUST-200,Corporate,"South","Accessories","USB-C Hubs",2,68.19,15,23.14,"Cash on Delivery",false
+180,ORD-20251174,2025-12-21,CUST-189,Consumer,"North","Accessories","Travel Packs",2,98.2,0,14.75,"Card",false
+181,ORD-20251175,2025-04-20,CUST-256,Consumer,"North","Apparel","Activewear",1,55.26,0,15.41,"Bank Transfer",false
+182,ORD-20251176,2025-04-06,CUST-128,Consumer,"West","Apparel","Footwear",1,103.3,10,15.31,"Card",false
+183,ORD-20251177,2025-05-08,CUST-118,Corporate,"East","Apparel","Activewear",4,59.67,10,19.25,"Bank Transfer",false
+184,ORD-20251178,2025-08-05,CUST-253,Consumer,"North","Accessories","Travel Packs",1,85.45,0,12.53,"Digital Wallet",false
+185,ORD-20251179,2025-08-23,CUST-187,,"North","Home & Office","Standing Desks",3,436.49,10,18.91,"Digital Wallet",false
+186,ORD-20251180,2025-09-02,CUST-288,Consumer,"North","Home & Office","Standing Desks",3,282.03,0,18.62,"Card",false
+187,ORD-20251174,2025-12-21,CUST-189,Consumer,"North","Accessories","Travel Packs",2,98.2,0,14.75,"Card",false
+188,ORD-20251181,2025-12-20,CUST-187,Small Business,"South","Accessories","Travel Packs",3,70.41,15,25.42,"Cash on Delivery",false
+189,ORD-20251182,2025-11-21,CUST-278,Corporate,"SOUTH ","Home & Office","Ergonomic Seating",2,302.19,25,22.96,"Card",false
+190,ORD-20251183,2025-10-26,CUST-226,Corporate,"West","Electronics","Monitors & Displays",5,258.96,15,23.2,"Bank Transfer",false
+191,ORD-20251184,2025-04-04,CUST-237,Consumer,"North","Electronics","Wireless Audio",2,111.69,0,17.87,"Bank Transfer",false
+192,ORD-20251185,2025-11-07,CUST-250,Corporate,"North","Home & Office","Standing Desks",4,424.04,10,23.02,"Digital Wallet",false
+193,ORD-20251186,2025-04-13,CUST-203,Consumer,"West","Electronics","Smart Peripherals",1,67.06,0,14.04,"Digital Wallet",false
+194,ORD-20251187,2025-10-22,CUST-116,Consumer,"South","Electronics","Wireless Audio",1,131.7,15,18.28,"Cash on Delivery",false
+195,ORD-20251188,2025-07-10,CUST-129,Consumer,"South","Home & Office","Ergonomic Seating",1,345.34,10,19.44,"Bank Transfer",false
+196,ORD-20251189,2025-04-04,CUST-130,Corporate,"West","Electronics","Monitors & Displays",4,264.87,0,22.91,"Digital Wallet",false
+197,ORD-20251190,2025-07-28,CUST-217,Consumer,"South","Home & Office","Desk Lighting",2,119.89,10,22.93,"Card",false
+198,ORD-20251191,12/11/2025,CUST-280,Corporate,"North","Accessories","Travel Packs",1,62.14,10,11.93,"Bank Transfer",false
+199,ORD-20251192,2025-03-14,CUST-102,Corporate,"East","Apparel","Footwear",1,120.63,15,13.25,"Bank Transfer",false
+200,ORD-20251193,2025-10-27,CUST-170,Small Business,"North","Apparel","Activewear",1,88.16,0,15.64,"Card",false
+201,ORD-20251194,2025-06-15,CUST-269,Small Business,"East","Electronics","Monitors & Displays",3,514.77,0,19.54,"Digital Wallet",false
+202,ORD-20251195,2025-07-16,CUST-163,Small Business,"West","Apparel","Outerwear",3,103.86,0,18.45,"Digital Wallet",false
+203,ORD-20251196,2025-12-07,CUST-268,Corporate,"West","Accessories","USB-C Hubs",3,68.18,10,18.86,"Bank Transfer",false
+204,ORD-20251197,2025-09-12,CUST-230,Small Business,"West","Accessories","Travel Packs",1,106.88,15,15.13,"Bank Transfer",false
+205,ORD-20251198,2025-07-22,CUST-172,Consumer,"East","Accessories","USB-C Hubs",2,63.16,0,17.33,"Card",false
+206,ORD-20251199,2025-12-11,CUST-213,Small Business,"North","Accessories","USB-C Hubs",3,39.09,0,20.51,"Card",false
+207,ORD-20251200,2025-07-15,CUST-237,Corporate,"North","Home & Office","Ergonomic Seating",5,204.17,0,21.73,"Card",false
+208,ORD-20251201,2025-01-02,CUST-245,Corporate,"East","Electronics","Smart Peripherals",4,117.11,0,19.1,"Bank Transfer",false
+209,ORD-20251202,2025-11-02,CUST-116,Small Business,"South","Accessories","USB-C Hubs",1,67.12,10,17.49,"Bank Transfer",false
+210,ORD-20251203,2025-05-03,CUST-288,Small Business,"West","Electronics","Smart Peripherals",2,102.71,10,17.31,"Bank Transfer",false
+211,ORD-20251204,2025-12-25,CUST-264,Small Business,"West","Electronics","Smart Peripherals",2,147.28,10,17.99,"Card",false
+212,ORD-20251205,2025-09-15,CUST-218,Corporate,"West","Electronics","Smart Peripherals",4,97.86,0,22.48,"Card",false
+213,ORD-20251206,2025-01-02,CUST-279,Small Business,"North","Accessories","Travel Packs",1,134.12,15,13.51,"Bank Transfer",false
+214,ORD-20251199,2025-12-11,CUST-213,Small Business,"North","Accessories","USB-C Hubs",3,39.09,0,20.51,"Card",false
+215,ORD-20251207,2025-12-04,CUST-203,Consumer,"West","Apparel","Activewear",2,41.76,15,16.77,"Bank Transfer",false
+216,ORD-20251208,2025-04-19,CUST-248,Consumer,"South","Electronics","Wireless Audio",2,94.23,,21.1,"Cash on Delivery",false
+217,ORD-20251209,2025-11-18,CUST-213,Corporate,"West","Electronics","Wireless Audio",2,186.89,10,17.48,"Digital Wallet",false
+218,ORD-20251210,2025-07-27,CUST-139,Small Business,"South","Apparel","Footwear",1,76.2,10,17.58,"Bank Transfer",false
+219,ORD-20251211,2025-02-03,CUST-169,Corporate,"North","Electronics","Smart Peripherals",4,45.28,10,19.7,"Digital Wallet",false
+220,ORD-20251212,2025-12-01,CUST-161,Corporate,"South","Home & Office","Standing Desks",4,533.98,10,25.5,"Card",false
+221,ORD-20251213,2025-07-22,CUST-126,Consumer,"West","Accessories","Laptop Sleeves",1,38.62,15,12.19,"Digital Wallet",false
+222,ORD-20251214,2025-02-10,CUST-135,Small Business,"North","Apparel","Outerwear",2,134.9,15,15.04,"Digital Wallet",false
+223,ORD-20251215,2025-09-20,CUST-229,Consumer,"North","Home & Office","Desk Lighting",3,76.41,0,18.28,"Digital Wallet",false
+224,ORD-20251216,2025-06-26,CUST-241,Consumer,"North","Home & Office","Standing Desks",2,289.03,0,17.18,"Digital Wallet",false
+225,ORD-20251217,2025-04-05,CUST-243,Small Business,"North","Electronics","Smart Peripherals",1,105.81,10,15.25,"Digital Wallet",false
+226,ORD-20251218,2025-03-26,CUST-228,Corporate,"North","Home & Office","Desk Lighting",5,78.71,0,21.67,"Bank Transfer",false
+227,ORD-20251219,2025-09-24,CUST-113,Small Business,"West","Accessories","Travel Packs",1,106.86,10,15.84,"Digital Wallet",false
+228,ORD-20251220,2025-01-27,CUST-277,Consumer,"West","Electronics","Wireless Audio",3,164.53,0,18.99,"Digital Wallet",false
+229,ORD-20251221,2025-04-12,CUST-134,Corporate,"South","Electronics","Wireless Audio",4,124.35,10,24.46,"Cash on Delivery",false
+230,ORD-20251222,2025-10-06,CUST-253,Small Business,"South","Accessories","Travel Packs",1,98.87,10,20.33,"Cash on Delivery",false
+231,ORD-20251223,2025-11-14,CUST-125,Consumer,"East","Electronics","Smart Peripherals",2,78.89,10,17.66,"Digital Wallet",false
+232,ORD-20251224,2025-12-05,CUST-115,Consumer,"West","Accessories","USB-C Hubs",1,53.37,10,12.03,"Card",false
+233,ORD-20251225,2025-06-16,CUST-198,Consumer," north ","Home & Office","Desk Lighting",1,64.04,10,15.16,"Bank Transfer",false
+234,ORD-20251226,2025-08-08,CUST-212,Corporate,"West","Electronics","Wireless Audio",1,147.57,15,15.16,"Card",false
+235,ORD-20251227,2025-05-16,CUST-201,Consumer,"North","Home & Office","Standing Desks",2,305.35,10,15.29,"Card",false
+236,ORD-20251228,04/07/2025,CUST-164,Corporate,"West","Accessories","Travel Packs",2,59.72,0,18.25,"Bank Transfer",false
+237,ORD-20251229,2025-08-10,CUST-159,Small Business,"East","Home & Office","Standing Desks",3,338.63,15,18.11,"Card",false
+238,ORD-20251230,2025-05-02,CUST-283,Consumer,"South","Accessories","USB-C Hubs",2,50.18,10,19.82,"Cash on Delivery",false
+239,ORD-20251231,2025-04-15,CUST-254,Corporate,"North","Electronics","Smart Peripherals",2,67.59,0,14.48,"Bank Transfer",false
+240,ORD-20251232,2025-04-24,CUST-181,Corporate,"North","Electronics","Smart Peripherals",4,48.64,10,21.93,"Digital Wallet",false
+241,ORD-20251233,2025-09-28,CUST-184,Small Business,"East","Electronics","Wireless Audio",2,122.01,0,17.65,"Bank Transfer",false
+242,ORD-20251234,2025-06-04,CUST-150,Consumer,"North","Home & Office","Desk Lighting",3,110.51,0,20.11,"Bank Transfer",false
+243,ORD-20251235,2025-08-03,CUST-146,Corporate,"East","Accessories","USB-C Hubs",3,72.19,15,16.94,"Card",false
+244,ORD-20251236,2025-08-13,CUST-174,Consumer,"South","Electronics","Smart Peripherals",1,56.26,15,17.09,"Cash on Delivery",false
+245,ORD-20251237,2025-10-05,CUST-127,Consumer,"North","Home & Office","Standing Desks",1,546.74,0,,"Bank Transfer",false
+246,ORD-20251238,2025-11-17,CUST-222,Consumer,"South","Accessories","Laptop Sleeves",2,28.72,25,22.54,"Digital Wallet",false
+247,ORD-20251239,2025-11-16,CUST-224,Small Business,"North","Electronics","Smart Peripherals",3,112.06,10,17.28,"Bank Transfer",false
+248,ORD-20251231,2025-04-15,CUST-254,Corporate,"North","Electronics","Smart Peripherals",2,67.59,0,14.48,"Bank Transfer",false
+249,ORD-20251240,2025-10-23,CUST-124,Consumer,"West","Apparel","Footwear",3,87.72,15,17.41,"Digital Wallet",false
+250,ORD-20251241,2025-03-10,CUST-183,Small Business,"East","Accessories","USB-C Hubs",1,60.22,15,13.2,"Digital Wallet",false
+251,ORD-20251242,2025-02-26,CUST-172,Corporate,"South","Electronics","Smart Peripherals",3,151.13,15,21.71,"Digital Wallet",false
+252,ORD-20251243,2025-10-22,CUST-112,Consumer,"West","Home & Office","Ergonomic Seating",2,475.79,10,15.03,"Card",false
+253,ORD-20251244,2025-08-25,CUST-222,Consumer,"East","Electronics","Monitors & Displays",3,223.73,0,18.85,"Bank Transfer",false
+254,ORD-20251245,2025-08-12,CUST-123,Consumer,"West","Electronics","Smart Peripherals",3,67.18,0,19.25,"Card",false
+255,ORD-20251246,2025-08-05,CUST-188,Corporate,"North","Electronics","Monitors & Displays",5,236.85,10,21.67,"Card",false
+256,ORD-20251247,2025-03-18,CUST-235,Corporate,"East","Accessories","Travel Packs",3,94.18,0,20.01,"Card",false
+257,ORD-20251248,2025-09-14,CUST-104,Corporate,"West","Electronics","Monitors & Displays",2,300.06,10,17.76,"Bank Transfer",false
+258,ORD-20251249,2025-10-15,CUST-160,Corporate,"East","Apparel","Footwear",1,88.13,0,12.45,"Card",true
+259,ORD-20251250,2025-03-05,CUST-119,Corporate,"South","Electronics","Wireless Audio",4,207.96,15,25.03,"Cash on Delivery",false
+260,ORD-20251251,2025-12-08,CUST-113,Small Business,"North","Electronics","Wireless Audio",2,85.22,15,17.35,"Card",false
+261,ORD-20251252,2025-04-23,CUST-107,Consumer,"West","Accessories","Laptop Sleeves",2,60.67,10,17.56,"Digital Wallet",true
+262,ORD-20251253,2025-11-04,CUST-127,Corporate,"South","Accessories","Laptop Sleeves",5,33.23,25,29.11,"Digital Wallet",false
+263,ORD-20251254,2025-08-19,CUST-270,Consumer,"North","Apparel","Activewear",3,84.78,0,18.68,"Card",false
+264,ORD-20251255,2025-12-13,CUST-228,Corporate,"South","Accessories","Laptop Sleeves",3,49.58,15,25.21,"Bank Transfer",false
+265,ORD-20251256,2025-09-23,CUST-149,Corporate,"North","Apparel","Footwear",4,147.67,10,19.88,"Card",false
+266,ORD-20251257,2025-10-12,CUST-264,Consumer,"West","Electronics","Monitors & Displays",3,445.39,0,16.75,"Bank Transfer",false
+267,ORD-20251258,2025-03-24,CUST-228,Corporate,"West","Home & Office","Standing Desks",3,640.5,15,19.25,"Bank Transfer",false
+268,ORD-20251259,2025-12-20,CUST-101,Corporate,"West","Home & Office","Desk Lighting",3,77.61,10,17.06,"Card",false
+269,ORD-20251260,2025-10-26,CUST-218,Consumer,"West","Electronics","Smart Peripherals",3,74.12,10,19.84,"Card",false
+270,ORD-20251261,2025-03-20,CUST-203,Corporate,"West","Electronics","Monitors & Displays",3,274.99,10,17.51,"Bank Transfer",false
+271,ORD-20251262,2025-11-28,CUST-165,Corporate,"North","Home & Office","Standing Desks",3,355.86,20,17.63,"Card",false
+272,ORD-20251263,2025-12-20,CUST-238,Consumer,"East","Electronics","Wireless Audio",1,222.99,10,14.7,"Card",false
+273,ORD-20251264,2025-05-03,CUST-194,Small Business,"North","Electronics","Wireless Audio",3,204.94,0,17.24,"Card",false
+274,ORD-20251265,23/11/2025,CUST-172,Consumer,"West","Home & Office","Standing Desks",3,613.6,20,18.87,"Digital Wallet",false
+275,ORD-20251256,2025-09-23,CUST-149,Corporate,"North","Apparel","Footwear",4,147.67,10,19.88,"Card",false
+276,ORD-20251266,2025-01-27,CUST-109,,"North","Accessories","Travel Packs",1,66.48,0,13.03,"Bank Transfer",false
+277,ORD-20251267,2025-10-18,CUST-268,Corporate,"East","Electronics","Smart Peripherals",1,92.19,0,14.4,"Bank Transfer",false
+278,ORD-20251268,2025-11-26,CUST-120,Consumer,"WEST ","Home & Office","Standing Desks",1,568.17,20,13.22,"Bank Transfer",true
+279,ORD-20251269,2025-09-10,CUST-218,Small Business,"South","Apparel","Activewear",3,63.62,15,23.52,"Card",false
+280,ORD-20251270,2025-12-01,CUST-165,Consumer,"South","Electronics","Smart Peripherals",2,62.78,25,21.4,"Cash on Delivery",false
+281,ORD-20251271,2025-04-07,CUST-164,Consumer,"South","Apparel","Footwear",2,102.84,25,20.39,"Digital Wallet",false
+282,ORD-20251272,2025-03-09,CUST-178,Consumer,"North","Electronics","Monitors & Displays",1,509.06,10,15.77,"Digital Wallet",false
+283,ORD-20251273,2025-01-25,CUST-105,Corporate,"North","Electronics","Smart Peripherals",1,123.29,0,13.45,"Digital Wallet",false
+284,ORD-20251274,2025-03-01,CUST-114,Small Business,"North","Apparel","Activewear",3,92.36,0,17.54,"Bank Transfer",false
+285,ORD-20251275,2025-05-02,CUST-219,Consumer,"North","Electronics","Wireless Audio",3,162.47,10,18.52,"Digital Wallet",false
+286,ORD-20251276,2025-01-19,CUST-192,Consumer,"North","Apparel","Outerwear",1,127.27,0,13.86,"Card",false
+287,ORD-20251277,2025-12-22,CUST-247,Consumer,"North","Electronics","Wireless Audio",1,108.46,10,12.23,"Bank Transfer",false
+288,ORD-20251278,2025-12-13,CUST-118,Consumer,"North","Apparel","Footwear",-2,100.1,0,15.64,"Digital Wallet",false
+289,ORD-20251279,2025-08-07,CUST-266,Consumer,"West","Home & Office","Desk Lighting",3,71.94,10,17.12,"Bank Transfer",false
+290,ORD-20251280,2025-05-05,CUST-114,Corporate,"North","Electronics","Smart Peripherals",3,157.35,0,17.76,"Card",false
+291,ORD-20251281,2025-02-05,CUST-141,Small Business,"North","Electronics","Smart Peripherals",3,140.98,15,20.53,"Digital Wallet",false
+292,ORD-20251282,2025-05-17,CUST-150,Small Business,"East","Accessories","USB-C Hubs",1,33.05,10,14.36,"Card",false
+293,ORD-20251283,2025-06-14,CUST-268,Small Business,"East","Home & Office","Standing Desks",1,412.82,10,13.63,"Card",false
+294,ORD-20251284,2025-02-09,CUST-136,Consumer,"North","Apparel","Outerwear",2,171.9,0,15.67,"Digital Wallet",false
+295,ORD-20251285,2025-12-11,CUST-198,Consumer,"South","Electronics","Wireless Audio",1,153.35,10,17.06,"Cash on Delivery",false
+296,ORD-20251286,2025-04-25,CUST-156,Small Business,"South","Accessories","USB-C Hubs",1,38.32,15,20.5,"Cash on Delivery",false
+297,ORD-20251287,2025-04-22,CUST-223,Corporate,"East","Home & Office","Standing Desks",4,508.92,15,21.12,"Digital Wallet",false
+298,ORD-20251288,2025-07-13,CUST-213,Consumer,"East","Home & Office","Desk Lighting",2,97.75,0,17.15,"Bank Transfer",false
+299,ORD-20251289,2025-12-28,CUST-175,Consumer,"North","Apparel","Footwear",2,131.98,15,14.55,"Bank Transfer",true
+300,ORD-20251290,2025-12-15,CUST-113,Corporate,"North","Home & Office","Desk Lighting",1,103.74,10,14.89,"Card",false
+301,ORD-20251291,2025-06-14,CUST-158,Corporate,"West","Accessories","USB-C Hubs",4,71.05,0,20.25,"Digital Wallet",true
+302,ORD-20251292,2025-06-23,CUST-241,Small Business,"North","Electronics","Monitors & Displays",2,361.63,0,15.14,"Card",false
+303,ORD-20251293,2025-10-13,CUST-289,Consumer,"West","Electronics","Smart Peripherals",3,65.5,0,19,"Digital Wallet",false
+304,ORD-20251294,2025-09-06,CUST-265,Corporate,"West","Electronics","Smart Peripherals",1,84.01,0,14.24,"Bank Transfer",false
+305,ORD-20251295,2025-09-06,CUST-212,Small Business,"West","Accessories","Laptop Sleeves",2,41.01,,16.2,"Bank Transfer",false
+306,ORD-20251296,2025-11-24,CUST-173,Corporate,"West","Electronics","Wireless Audio",5,129.64,20,21.89,"Digital Wallet",false
+307,ORD-20251297,2025-09-07,CUST-222,Consumer,"West","Apparel","Outerwear",2,117.36,10,14.31,"Digital Wallet",false
+308,ORD-20251298,2025-06-05,CUST-273,Corporate,"West","Electronics","Wireless Audio",3,162.22,0,19.76,"Digital Wallet",false
+309,ORD-20251299,2025-06-07,CUST-270,Corporate,"North","Accessories","Laptop Sleeves",1,39.52,0,13.51,"Digital Wallet",false
+310,ORD-20251300,2025-05-25,CUST-282,Small Business,"South","Home & Office","Ergonomic Seating",2,263.95,25,20.82,"Cash on Delivery",false
+311,ORD-20251290,2025-12-15,CUST-113,Corporate,"North","Home & Office","Desk Lighting",1,103.74,10,14.89,"Card",false
+312,ORD-20251301,2025-08-11,CUST-239,Consumer,"South","Home & Office","Ergonomic Seating",2,311.8,10,21.04,"Card",false
+313,ORD-20251302,25/11/2025,CUST-234,Consumer,"East","Home & Office","Ergonomic Seating",3,330.66,10,18.05,"Bank Transfer",false
+314,ORD-20251303,2025-06-15,CUST-182,Consumer,"North","Accessories","Travel Packs",1,109.27,0,14.81,"Card",false
+315,ORD-20251304,2025-12-02,CUST-243,Consumer,"North","Electronics","Monitors & Displays",2,296.23,10,14.54,"Card",false
+316,ORD-20251305,2025-10-15,CUST-218,Corporate,"South","Accessories","Laptop Sleeves",5,38.3,10,30.15,"Cash on Delivery",false
+317,ORD-20251306,2025-07-10,CUST-188,Corporate,"South","Electronics","Monitors & Displays",1,475.01,10,17.85,"Bank Transfer",false
+318,ORD-20251307,2025-07-26,CUST-278,Corporate,"East","Home & Office","Standing Desks",2,283.69,15,15.09,"Card",false
+319,ORD-20251308,2025-11-11,CUST-237,Consumer,"West","Accessories","Travel Packs",1,126.19,20,14.63,"Card",false
+320,ORD-20251309,2025-01-09,CUST-236,Small Business,"West","Accessories","Laptop Sleeves",1,48.74,0,12.09,"Card",false
+321,ORD-20251310,2025-07-01,CUST-111,Corporate,"South","Apparel","Activewear",2,48.52,15,22.36,"Bank Transfer",false
+322,ORD-20251311,2025-12-14,CUST-228,Consumer," west ","Apparel","Footwear",2,137.99,10,16.96,"Card",false
+323,ORD-20251312,2025-03-07,CUST-117,Corporate,"North","Home & Office","Standing Desks",5,280.09,0,23.62,"Bank Transfer",false
+324,ORD-20251313,2025-09-07,CUST-212,Consumer,"North","Electronics","Monitors & Displays",3,374.36,0,17.88,"Card",false
+325,ORD-20251314,2025-11-15,CUST-131,Corporate,"North","Electronics","Monitors & Displays",1,543.14,20,13.82,"Digital Wallet",false
+326,ORD-20251315,2025-09-24,CUST-273,Small Business,"East","Accessories","Laptop Sleeves",1,62.81,15,14.18,"Digital Wallet",false
+327,ORD-20251316,2025-09-07,CUST-119,Consumer,"South","Accessories","USB-C Hubs",3,71.14,25,25.23,"Cash on Delivery",true
+328,ORD-20251317,2025-04-24,CUST-201,Consumer,"West","Apparel","Activewear",1,85.92,10,13.51,"Digital Wallet",true
+329,ORD-20251318,2025-05-26,CUST-129,Corporate,"East","Accessories","Laptop Sleeves",4,38.43,0,21.54,"Card",false
+330,ORD-20251319,2025-08-20,CUST-140,Corporate,"East","Apparel","Outerwear",2,168.2,10,18.28,"Bank Transfer",false
+331,ORD-20251320,2025-11-19,CUST-104,Corporate,"West","Electronics","Smart Peripherals",3,102.35,20,19.26,"Digital Wallet",false
+332,ORD-20251321,2025-04-25,CUST-261,Consumer,"North","Accessories","USB-C Hubs",1,71.74,0,14.27,"Bank Transfer",false
+333,ORD-20251322,2025-10-06,CUST-263,Consumer,"West","Electronics","Smart Peripherals",3,71.93,0,20.68,"Digital Wallet",true
+334,ORD-20251311,2025-12-14,CUST-228,Consumer," west ","Apparel","Footwear",2,137.99,10,16.96,"Card",false
+335,ORD-20251323,2025-04-23,CUST-123,Consumer,"South","Electronics","Monitors & Displays",3,319.87,15,25.04,"Bank Transfer",false
+336,ORD-20251324,2025-01-09,CUST-116,Consumer,"East","Home & Office","Standing Desks",3,565.75,0,,"Bank Transfer",false
+337,ORD-20251325,2025-04-15,CUST-165,Corporate,"North","Home & Office","Ergonomic Seating",2,287.78,10,17.25,"Bank Transfer",false
+338,ORD-20251326,2025-03-19,CUST-234,Consumer,"East","Home & Office","Standing Desks",1,575.39,15,15.72,"Card",false
+339,ORD-20251327,2025-06-19,CUST-172,Corporate,"North","Electronics","Smart Peripherals",5,79.25,10,23.02,"Bank Transfer",false
+340,ORD-20251328,2025-05-21,CUST-224,Small Business,"North","Apparel","Activewear",2,85.97,0,16.48,"Bank Transfer",false
+341,ORD-20251329,2025-12-27,CUST-108,Corporate,"West","Apparel","Activewear",1,76.83,10,13.62,"Digital Wallet",false
+342,ORD-20251330,2025-06-17,CUST-205,Consumer,"North","Home & Office","Ergonomic Seating",2,316.63,10,15.56,"Bank Transfer",false
+343,ORD-20251331,2025-12-18,CUST-249,Consumer,"East","Home & Office","Ergonomic Seating",1,407.21,15,15.03,"Bank Transfer",false
+344,ORD-20251332,2025-01-17,CUST-289,Consumer,"South","Electronics","Monitors & Displays",3,504.25,15,22.41,"Digital Wallet",false
+345,ORD-20251333,2025-10-12,CUST-109,Corporate,"North","Home & Office","Standing Desks",3,470.37,10,19.28,"Bank Transfer",false
+346,ORD-20251334,2025-03-05,CUST-103,Consumer,"West","Apparel","Outerwear",2,117.63,15,17.57,"Card",false
+347,ORD-20251335,2025-05-26,CUST-107,Corporate,"North","Apparel","Activewear",2,86.08,0,14.73,"Card",false
+348,ORD-20251336,2025-10-12,CUST-157,Consumer,"North","Apparel","Outerwear",3,119.38,10,20.56,"Digital Wallet",false
+349,ORD-20251337,2025-07-27,CUST-260,Consumer,"South","Electronics","Wireless Audio",1,230.41,25,17.15,"Digital Wallet",false
+350,ORD-20251338,2025-10-22,CUST-108,Small Business,"North","Home & Office","Standing Desks",2,607.4,0,16.08,"Digital Wallet",false
+351,ORD-20251339,19/02/2025,CUST-181,Consumer,"West","Electronics","Wireless Audio",2,197.78,0,14.33,"Digital Wallet",false
+352,ORD-20251340,2025-07-16,CUST-104,Consumer,"South","Electronics","Smart Peripherals",1,107.37,25,17.54,"Digital Wallet",false
+353,ORD-20251341,2025-12-01,CUST-279,Small Business,"South","Home & Office","Ergonomic Seating",3,214.11,15,24.82,"Digital Wallet",false
+354,ORD-20251342,2025-09-09,CUST-292,Consumer,"North","Apparel","Footwear",1,94.15,0,15.24,"Digital Wallet",false
+355,ORD-20251343,2025-01-22,CUST-242,Corporate,"North","Home & Office","Desk Lighting",3,101.55,0,20.16,"Digital Wallet",false
+356,ORD-20251344,2025-11-18,CUST-224,Small Business,"West","Accessories","Laptop Sleeves",3,37.47,20,17.89,"Bank Transfer",false
+357,ORD-20251345,2025-06-08,CUST-168,Consumer,"East","Accessories","Laptop Sleeves",3,39.64,0,20.22,"Bank Transfer",false
+358,ORD-20251346,2025-03-05,CUST-119,Small Business,"West","Electronics","Wireless Audio",3,225.42,10,20.38,"Digital Wallet",false
+359,ORD-20251347,2025-01-07,CUST-165,Consumer,"North","Apparel","Activewear",1,37.36,0,15.44,"Bank Transfer",true
+360,ORD-20251348,2025-08-12,CUST-208,Consumer,"East","Home & Office","Standing Desks",2,472.35,10,14.71,"Card",false
+361,ORD-20251349,2025-05-15,CUST-249,Consumer,"East","Electronics","Smart Peripherals",3,129.8,0,19.83,"Digital Wallet",false
+362,ORD-20251350,2025-01-18,CUST-165,Small Business,"North","Home & Office","Desk Lighting",2,116.25,15,16.39,"Digital Wallet",true
+363,ORD-20251351,2025-08-12,CUST-153,Consumer,"East","Electronics","Smart Peripherals",3,150.2,15,18.09,"Bank Transfer",false
+364,ORD-20251352,2025-09-19,CUST-194,Small Business,"West","Electronics","Monitors & Displays",1,326.3,0,13.14,"Card",false
+365,ORD-20251353,2025-10-12,CUST-223,,"North","Electronics","Wireless Audio",3,192.42,10,17.36,"Digital Wallet",false
+366,ORD-20251354,2025-08-27,CUST-112,Consumer,"SOUTH ","Home & Office","Desk Lighting",1,64.96,10,16.91,"Bank Transfer",false
+367,ORD-20251355,2025-08-03,CUST-256,Corporate,"East","Apparel","Activewear",2,45.87,0,17.39,"Card",false
+368,ORD-20251356,2025-06-16,CUST-227,Corporate,"South","Electronics","Smart Peripherals",3,45.65,10,24.7,"Bank Transfer",false
+369,ORD-20251357,2025-10-03,CUST-125,Corporate,"East","Accessories","Laptop Sleeves",5,51.22,15,21.55,"Card",false
+370,ORD-20251345,2025-06-08,CUST-168,Consumer,"East","Accessories","Laptop Sleeves",3,39.64,0,20.22,"Bank Transfer",false
+371,ORD-20251358,2025-12-18,CUST-227,Consumer,"North","Accessories","USB-C Hubs",1,33.62,10,14.83,"Card",false
+372,ORD-20251359,2025-11-25,CUST-199,Corporate,"South","Home & Office","Ergonomic Seating",5,232.13,25,27.37,"Cash on Delivery",false
+373,ORD-20251360,2025-05-10,CUST-199,Consumer,"West","Home & Office","Standing Desks",1,628.31,0,12.23,"Digital Wallet",false
+374,ORD-20251361,2025-08-23,CUST-281,Consumer,"West","Home & Office","Ergonomic Seating",2,270.08,0,16.43,"Digital Wallet",false
+375,ORD-20251362,2025-04-25,CUST-247,Consumer,"North","Home & Office","Ergonomic Seating",2,295.58,0,17.53,"Digital Wallet",false
+376,ORD-20251363,2025-11-05,CUST-246,Consumer,"West","Electronics","Monitors & Displays",1,488.41,20,14.35,"Digital Wallet",false
+377,ORD-20251364,2025-10-07,CUST-183,Corporate,"South","Home & Office","Desk Lighting",5,63.92,25,30.34,"Card",false
+378,ORD-20251365,2025-11-19,CUST-123,Consumer,"North","Electronics","Monitors & Displays",3,230.23,20,19.17,"Card",false
+379,ORD-20251366,2025-04-01,CUST-291,Consumer,"East","Accessories","USB-C Hubs",3,35.7,10,19.87,"Card",false
+380,ORD-20251367,2025-02-12,CUST-211,Consumer,"North","Electronics","Wireless Audio",2,188.75,0,15.88,"Card",false
+381,ORD-20251368,2025-01-11,CUST-112,Consumer,"North","Home & Office","Ergonomic Seating",1,436.29,10,12.98,"Card",false
+382,ORD-20251369,2025-09-22,CUST-133,Consumer,"West","Apparel","Footwear",1,129.83,0,12.72,"Card",false
+383,ORD-20251370,2025-05-22,CUST-243,Corporate,"West","Apparel","Footwear",4,105.83,0,21.79,"Bank Transfer",false
+384,ORD-20251371,2025-12-15,CUST-137,Consumer,"East","Electronics","Smart Peripherals",3,71.21,0,17.94,"Bank Transfer",false
+385,ORD-20251372,2025-12-17,CUST-251,Consumer,"East","Home & Office","Desk Lighting",2,95.35,0,16.12,"Bank Transfer",false
+386,ORD-20251373,2025-04-07,CUST-253,Consumer,"North","Electronics","Smart Peripherals",3,109.46,10,17.02,"Bank Transfer",false
+387,ORD-20251374,2025-11-16,CUST-149,Consumer,"West","Home & Office","Desk Lighting",1,44.82,10,12.22,"Card",false
+388,ORD-20251375,2025-02-13,CUST-230,Small Business,"East","Electronics","Smart Peripherals",2,83.15,0,14.51,"Card",false
+389,ORD-20251376,16/08/2025,CUST-272,Consumer,"East","Electronics","Wireless Audio",2,192.41,0,15.05,"Card",false
+390,ORD-20251377,2025-03-04,CUST-286,Consumer,"West","Home & Office","Desk Lighting",3,69.67,0,18.4,"Card",false
+391,ORD-20251378,2025-12-05,CUST-292,Corporate,"South","Accessories","USB-C Hubs",2,85.34,15,23.2,"Bank Transfer",false
+392,ORD-20251379,2025-12-21,CUST-112,Corporate,"South","Electronics","Monitors & Displays",5,424.88,10,27.22,"Bank Transfer",false
+393,ORD-20251380,2025-03-06,CUST-188,Corporate,"East","Electronics","Monitors & Displays",1,418.23,0,13.45,"Digital Wallet",false
+394,ORD-20251381,2025-10-23,CUST-260,Consumer,"West","Accessories","Travel Packs",1,129.93,0,13.34,"Digital Wallet",false
+395,ORD-20251382,2025-10-13,CUST-204,Consumer,"South","Electronics","Monitors & Displays",1,242.08,,18.41,"Cash on Delivery",false
+396,ORD-20251383,2025-02-20,CUST-185,Consumer,"East","Electronics","Smart Peripherals",1,110.93,15,12.4,"Bank Transfer",false
+397,ORD-20251384,2025-11-22,CUST-288,Small Business,"North","Electronics","Smart Peripherals",2,129.69,10,15.96,"Bank Transfer",false
+398,ORD-20251385,2025-12-04,CUST-168,Consumer,"West","Home & Office","Standing Desks",3,586.63,10,20.16,"Card",false
+399,ORD-20251386,2025-02-04,CUST-273,Consumer,"West","Apparel","Footwear",1,120.6,0,13.98,"Bank Transfer",false
+400,ORD-20251387,2025-11-07,CUST-118,Consumer,"South","Electronics","Monitors & Displays",2,345.53,15,20.91,"Cash on Delivery",false
+401,ORD-20251388,2025-10-23,CUST-291,Small Business,"South","Accessories","USB-C Hubs",2,63.95,15,19.95,"Bank Transfer",false
+402,ORD-20251389,2025-04-26,CUST-241,Consumer,"North","Home & Office","Desk Lighting",2,66.92,10,15.04,"Card",false
+403,ORD-20251376,16/08/2025,CUST-272,Consumer,"East","Electronics","Wireless Audio",2,192.41,0,15.05,"Card",false
+404,ORD-20251390,2025-06-17,CUST-273,Consumer,"East","Accessories","USB-C Hubs",2,64.34,0,15,"Card",false
+405,ORD-20251391,2025-11-12,CUST-165,Corporate,"North","Home & Office","Desk Lighting",3,56.82,20,18.66,"Card",false
+406,ORD-20251392,2025-04-22,CUST-222,Consumer,"West","Home & Office","Desk Lighting",2,71.5,0,14.47,"Card",false
+407,ORD-20251393,2025-06-25,CUST-154,Corporate,"West","Electronics","Monitors & Displays",5,526.18,0,23.64,"Bank Transfer",false
+408,ORD-20251394,2025-01-25,CUST-271,Consumer,"South","Electronics","Smart Peripherals",2,134.51,25,20.28,"Card",false
+409,ORD-20251395,2025-02-10,CUST-246,Small Business,"West","Electronics","Smart Peripherals",1,51.02,10,15,"Bank Transfer",false
+410,ORD-20251396,2025-02-15,CUST-231,Consumer,"East","Apparel","Activewear",1,71.89,10,15.88,"Card",false
+411,ORD-20251397,2025-06-08,CUST-214,Small Business," south ","Home & Office","Standing Desks",3,501.27,25,22.75,"Cash on Delivery",false
+412,ORD-20251398,2025-09-10,CUST-216,Consumer,"North","Accessories","USB-C Hubs",2,63.01,0,15.66,"Bank Transfer",false
+413,ORD-20251399,2025-06-08,CUST-174,Corporate,"South","Apparel","Activewear",2,37.83,10,22.05,"Bank Transfer",false
+414,ORD-20251400,2025-04-12,CUST-283,Small Business,"East","Electronics","Wireless Audio",2,227.58,10,16.98,"Digital Wallet",false
+415,ORD-20251401,2025-10-17,CUST-274,Corporate,"North","Accessories","USB-C Hubs",5,44.79,0,24.59,"Digital Wallet",false
+416,ORD-20251402,2025-03-18,CUST-194,Consumer,"North","Accessories","Laptop Sleeves",1,35.2,0,14.03,"Digital Wallet",false
+417,ORD-20251403,2025-12-17,CUST-103,Consumer,"East","Apparel","Outerwear",2,171.97,10,15.02,"Card",true
+418,ORD-20251404,2025-10-05,CUST-157,Corporate,"North","Accessories","USB-C Hubs",4,86.73,10,22.49,"Digital Wallet",false
+419,ORD-20251405,2025-05-10,CUST-177,Corporate,"South","Accessories","Laptop Sleeves",2,48.21,10,20.38,"Bank Transfer",false
+420,ORD-20251406,2025-09-02,CUST-289,Corporate,"North","Electronics","Wireless Audio",5,88.39,10,22.9,"Digital Wallet",false
+421,ORD-20251407,2025-07-16,CUST-224,Corporate,"North","Accessories","USB-C Hubs",2,50.01,15,15.68,"Digital Wallet",false
+422,ORD-20251408,2025-09-22,CUST-267,Consumer,"West","Home & Office","Desk Lighting",3,83.39,0,18.79,"Digital Wallet",false
+423,ORD-20251409,2025-07-23,CUST-125,Corporate,"North","Accessories","Laptop Sleeves",2,55.51,15,16.96,"Digital Wallet",false
+424,ORD-20251410,2025-10-15,CUST-192,Consumer,"East","Electronics","Monitors & Displays",1,246.19,10,13.98,"Bank Transfer",false
+425,ORD-20251411,2025-06-15,CUST-271,Consumer,"North","Electronics","Smart Peripherals",2,77.67,0,,"Bank Transfer",false
+426,ORD-20251412,2025-06-02,CUST-163,Corporate,"West","Electronics","Smart Peripherals",2,9999.99,10,17.08,"Card",false
+427,ORD-20251413,08/06/2025,CUST-251,Consumer,"North","Electronics","Smart Peripherals",1,83.23,10,14.24,"Bank Transfer",true
+428,ORD-20251414,2025-01-02,CUST-261,Consumer,"South","Home & Office","Standing Desks",3,633.95,15,23.45,"Bank Transfer",false
+429,ORD-20251415,2025-10-08,CUST-249,Small Business,"East","Apparel","Footwear",3,118.83,15,20.55,"Digital Wallet",false
+430,ORD-20251416,2025-08-20,CUST-109,Consumer,"West","Home & Office","Ergonomic Seating",3,267.18,0,20.15,"Card",false
+431,ORD-20251417,2025-01-11,CUST-208,Consumer,"East","Electronics","Smart Peripherals",3,94.68,10,18.29,"Digital Wallet",false
+432,ORD-20251418,2025-08-10,CUST-242,Corporate,"East","Accessories","USB-C Hubs",2,87.12,0,17.72,"Bank Transfer",false
+433,ORD-20251419,2025-10-05,CUST-219,Consumer,"West","Apparel","Footwear",2,99.74,15,17.12,"Bank Transfer",false
+434,ORD-20251420,2025-10-25,CUST-108,Small Business,"West","Apparel","Activewear",2,61.48,0,14.3,"Bank Transfer",false
+435,ORD-20251406,2025-09-02,CUST-289,Corporate,"North","Electronics","Wireless Audio",5,88.39,10,22.9,"Digital Wallet",false
+436,ORD-20251421,2025-11-18,CUST-181,Corporate,"West","Home & Office","Standing Desks",4,625.94,10,22.26,"Card",false
+437,ORD-20251422,2025-06-17,CUST-145,Corporate,"West","Accessories","Laptop Sleeves",5,45.46,15,23.52,"Bank Transfer",false
+438,ORD-20251423,2025-08-03,CUST-263,Small Business,"West","Apparel","Footwear",3,141.69,10,18.93,"Card",false
+439,ORD-20251424,2025-12-27,CUST-120,Consumer,"East","Home & Office","Ergonomic Seating",3,477.39,0,17.67,"Card",false
+440,ORD-20251425,2025-01-18,CUST-135,Consumer,"North","Home & Office","Ergonomic Seating",3,401.03,0,17.14,"Bank Transfer",false
+441,ORD-20251426,2025-09-13,CUST-264,Small Business,"South","Electronics","Wireless Audio",3,220.48,25,24.31,"Card",false
+442,ORD-20251427,2025-03-17,CUST-256,Small Business,"South","Home & Office","Desk Lighting",3,85.92,15,22.72,"Card",false
+443,ORD-20251428,2025-04-03,CUST-240,Corporate,"West","Home & Office","Desk Lighting",5,54.42,0,21.56,"Bank Transfer",false
+444,ORD-20251429,2025-02-16,CUST-174,Consumer,"East","Accessories","Travel Packs",1,68.39,0,14.91,"Card",false
+445,ORD-20251430,2025-10-11,CUST-215,Consumer,"North","Electronics","Smart Peripherals",1,109.97,0,12.3,"Bank Transfer",false
+446,ORD-20251431,2025-11-06,CUST-258,Corporate,"East","Electronics","Smart Peripherals",1,156.14,10,13.18,"Digital Wallet",false
+447,ORD-20251432,2025-04-23,CUST-115,Corporate,"North","Electronics","Wireless Audio",4,196.22,0,22.2,"Digital Wallet",false
+448,ORD-20251433,2025-11-27,CUST-262,Consumer,"North","Home & Office","Standing Desks",1,329.39,20,12.22,"Digital Wallet",false
+449,ORD-20251434,2025-06-20,CUST-243,Consumer,"East","Electronics","Smart Peripherals",3,47.35,15,20.2,"Card",false
+450,ORD-20251435,2025-04-17,CUST-261,Corporate,"West","Electronics","Wireless Audio",2,128.12,10,18.27,"Digital Wallet",false
+451,ORD-20251436,2025-08-06,CUST-286,Consumer,"North","Electronics","Smart Peripherals",1,105.97,10,15.85,"Bank Transfer",false
+452,ORD-20251437,2025-07-07,CUST-226,Corporate,"North","Accessories","USB-C Hubs",4,38,10,19.59,"Card",false
+453,ORD-20251438,2025-10-06,CUST-147,Corporate,"East","Apparel","Activewear",1,89.96,0,14.39,"Card",false
+454,ORD-20251439,2025-06-24,CUST-161,Consumer,"South","Home & Office","Ergonomic Seating",2,201.02,10,21.54,"Bank Transfer",false
+455,ORD-20251440,2025-05-09,CUST-114,Consumer,"WEST ","Apparel","Outerwear",2,162.11,0,16.77,"Digital Wallet",false
+456,ORD-20251441,2025-04-05,CUST-133,Corporate,"North","Home & Office","Desk Lighting",3,83.65,10,17.09,"Digital Wallet",false
+457,ORD-20251442,2025-08-05,CUST-283,Consumer,"North","Electronics","Smart Peripherals",3,91.87,10,17.97,"Bank Transfer",false
+458,ORD-20251443,2025-11-12,CUST-283,Consumer,"South","Apparel","Outerwear",3,115.9,15,24.52,"Digital Wallet",false
+459,ORD-20251444,2025-09-12,CUST-199,Small Business,"South","Apparel","Footwear",3,146.07,25,22.09,"Cash on Delivery",true
+460,ORD-20251445,2025-12-20,CUST-232,Consumer,"North","Home & Office","Desk Lighting",2,104.11,0,17.43,"Digital Wallet",true
+461,ORD-20251446,2025-09-24,CUST-196,Consumer,"East","Electronics","Wireless Audio",3,107.31,0,20.47,"Bank Transfer",false
+462,ORD-20251447,2025-09-10,CUST-287,Small Business,"West","Electronics","Monitors & Displays",1,452.34,10,12.68,"Card",false
+463,ORD-20251448,2025-03-15,CUST-282,Consumer,"East","Home & Office","Standing Desks",2,285.28,0,17.86,"Card",false
+464,ORD-20251449,2025-08-13,CUST-163,Consumer,"West","Accessories","Laptop Sleeves",1,66.94,15,12.85,"Card",true
+465,ORD-20251450,07/01/2025,CUST-227,Consumer,"North","Accessories","Laptop Sleeves",3,51.66,0,17.79,"Card",false
+466,ORD-20251451,2025-05-10,CUST-107,Consumer,"South","Apparel","Footwear",2,150.23,15,21.93,"Card",false
+467,ORD-20251452,2025-07-08,CUST-165,Consumer,"North","Electronics","Smart Peripherals",1,85.37,15,15.61,"Card",false
+468,ORD-20251453,2025-07-20,CUST-146,Consumer,"West","Electronics","Smart Peripherals",2,45.76,0,14.75,"Digital Wallet",false
+469,ORD-20251438,2025-10-06,CUST-147,Corporate,"East","Apparel","Activewear",1,89.96,0,14.39,"Card",false
+470,ORD-20251454,2025-04-11,CUST-142,Consumer,"South","Apparel","Footwear",1,128.71,10,19.41,"Cash on Delivery",true
+471,ORD-20251455,2025-01-13,CUST-246,Corporate,"North","Electronics","Wireless Audio",4,187.47,15,20.75,"Bank Transfer",false
+472,ORD-20251456,2025-06-08,CUST-276,Corporate,"West","Apparel","Footwear",4,82.95,0,20.01,"Bank Transfer",false
+473,ORD-20251457,2025-11-24,CUST-184,Corporate,"North","Electronics","Wireless Audio",1,152.12,20,14.07,"Bank Transfer",false
+474,ORD-20251458,2025-05-04,CUST-273,Consumer,"North","Accessories","Travel Packs",2,119.68,0,15.24,"Bank Transfer",false
+475,ORD-20251459,2025-03-02,CUST-130,Consumer,"West","Apparel","Activewear",3,55.26,10,17.73,"Card",false
+476,ORD-20251460,2025-11-22,CUST-273,Consumer,"East","Apparel","Outerwear",2,167.35,10,16.71,"Card",false
+477,ORD-20251461,2025-03-22,CUST-203,Small Business,"West","Home & Office","Ergonomic Seating",1,284.6,0,15.62,"Digital Wallet",false
+478,ORD-20251462,2025-04-19,CUST-197,Consumer,"South","Electronics","Smart Peripherals",3,60.87,10,23.49,"Digital Wallet",false
+479,ORD-20251463,2025-03-18,CUST-181,Corporate,"East","Home & Office","Desk Lighting",3,52.7,10,20.13,"Digital Wallet",false
+480,ORD-20251464,2025-04-23,CUST-202,Corporate,"East","Home & Office","Desk Lighting",2,99.47,0,17.17,"Digital Wallet",false
+481,ORD-20251465,2025-07-13,CUST-109,Consumer,"North","Electronics","Monitors & Displays",1,354.75,0,14.83,"Digital Wallet",false
+482,ORD-20251466,2025-03-10,CUST-176,Consumer,"East","Home & Office","Standing Desks",1,561.89,15,12.04,"Card",false
+483,ORD-20251467,2025-11-17,CUST-295,Small Business,"South","Accessories","Travel Packs",3,119.69,10,23.4,"Cash on Delivery",false
+484,ORD-20251468,2025-11-20,CUST-257,Small Business,"North","Home & Office","Desk Lighting",2,91.23,10,14.84,"Digital Wallet",false
+485,ORD-20251469,2025-09-28,CUST-212,Consumer,"East","Accessories","USB-C Hubs",3,76.05,,19.97,"Digital Wallet",false
+486,ORD-20251470,2025-11-20,CUST-134,Small Business,"North","Apparel","Footwear",3,120.03,20,19.53,"Bank Transfer",false
+487,ORD-20251471,2025-08-13,CUST-113,Small Business,"East","Home & Office","Desk Lighting",2,102.47,15,17.7,"Card",false
+488,ORD-20251472,2025-04-13,CUST-258,Corporate,"North","Apparel","Activewear",4,82.22,0,22.37,"Card",false
+489,ORD-20251473,2025-10-01,CUST-208,Consumer,"West","Home & Office","Standing Desks",3,377.93,15,20.59,"Card",false
+490,ORD-20251474,2025-02-22,CUST-117,Consumer,"South","Apparel","Footwear",1,152.67,25,18.94,"Bank Transfer",false
+491,ORD-20251475,2025-02-26,CUST-148,Consumer,"East","Apparel","Outerwear",1,109.1,0,13.54,"Bank Transfer",false
+492,ORD-20251476,2025-10-01,CUST-130,Corporate,"West","Electronics","Wireless Audio",2,135.97,10,14.56,"Digital Wallet",false
+493,ORD-20251477,2025-01-18,CUST-229,Consumer,"North","Electronics","Smart Peripherals",1,50.49,0,15.09,"Digital Wallet",false
+494,ORD-20251478,2025-02-04,CUST-118,Consumer,"East","Electronics","Wireless Audio",3,140.91,10,16.73,"Digital Wallet",false
+495,ORD-20251479,2025-11-05,CUST-254,Corporate,"East","Accessories","USB-C Hubs",3,76.13,20,18.3,"Digital Wallet",false
+496,ORD-20251480,2025-11-27,CUST-283,Corporate,"East","Home & Office","Desk Lighting",5,115.36,20,22.14,"Digital Wallet",false
+497,ORD-20251481,2025-05-22,CUST-271,Corporate,"North","Home & Office","Desk Lighting",1,85.35,10,15.06,"Card",false
+498,ORD-20251482,2025-09-24,CUST-268,Corporate,"South","Home & Office","Ergonomic Seating",5,479.52,10,27.61,"Card",false
+499,ORD-20251483,2025-07-17,CUST-288,Small Business," east ","Home & Office","Standing Desks",3,332.76,15,20.63,"Digital Wallet",false
+500,ORD-20251484,2025-12-22,CUST-171,Small Business,"East","Electronics","Monitors & Displays",2,555.25,15,15.12,"Digital Wallet",false
+501,ORD-20251485,2025-09-11,CUST-168,Consumer,"East","Home & Office","Desk Lighting",2,90.01,0,14.61,"Bank Transfer",false
+502,ORD-20251486,2025-10-08,CUST-235,Small Business,"East","Accessories","Travel Packs",1,62.19,10,15.67,"Bank Transfer",false
+503,ORD-20251487,08/02/2025,CUST-276,Consumer,"North","Home & Office","Standing Desks",1,512.53,0,13.34,"Card",false
+504,ORD-20251488,2025-11-08,CUST-265,Consumer,"South","Home & Office","Standing Desks",2,549.27,15,21,"Cash on Delivery",true
+505,ORD-20251472,2025-04-13,CUST-258,Corporate,"North","Apparel","Activewear",4,82.22,0,22.37,"Card",false
+506,ORD-20251489,2025-01-01,CUST-132,Small Business,"West","Apparel","Outerwear",1,126.91,15,15.66,"Digital Wallet",true
+507,ORD-20251490,2025-01-16,CUST-279,Corporate,"West","Apparel","Outerwear",4,87.76,15,19.14,"Card",false
+508,ORD-20251491,2025-06-02,CUST-261,Corporate,"West","Electronics","Monitors & Displays",4,507.78,0,21.15,"Bank Transfer",false
+509,ORD-20251492,2025-02-24,CUST-176,Corporate,"West","Electronics","Monitors & Displays",5,369.84,0,25.32,"Bank Transfer",false
+510,ORD-20251493,2025-02-09,CUST-144,Corporate,"West","Accessories","USB-C Hubs",3,51.26,10,17.7,"Card",false
+511,ORD-20251494,2025-09-28,CUST-243,Consumer,"West","Electronics","Smart Peripherals",2,90.38,10,17.56,"Digital Wallet",true
+512,ORD-20251495,2025-02-23,CUST-114,Consumer,"West","Electronics","Wireless Audio",1,141.24,10,14.25,"Bank Transfer",false
+513,ORD-20251496,2025-12-14,CUST-187,Consumer,"North","Accessories","USB-C Hubs",2,68.64,0,14.81,"Digital Wallet",false
+514,ORD-20251497,2025-10-20,CUST-293,Small Business,"North","Apparel","Activewear",2,47.04,0,17.97,"Card",false
+515,ORD-20251498,2025-07-22,CUST-224,Corporate,"West","Accessories","Travel Packs",1,73.24,0,,"Digital Wallet",false
+516,ORD-20251499,2025-09-19,CUST-265,Consumer,"West","Home & Office","Desk Lighting",2,48.91,10,14.42,"Card",false
+517,ORD-20251500,2025-05-13,CUST-277,Consumer,"South","Apparel","Footwear",3,75.24,10,24.07,"Digital Wallet",false
+518,ORD-20251501,2025-11-08,CUST-229,Consumer,"North","Accessories","Laptop Sleeves",1,50.38,10,13.65,"Bank Transfer",false
+519,ORD-20251502,2025-05-05,CUST-158,Consumer,"North","Accessories","Travel Packs",3,74.54,0,19.59,"Bank Transfer",false
+520,ORD-20251503,2025-02-19,CUST-128,Corporate,"West","Accessories","USB-C Hubs",3,76.85,15,20.18,"Digital Wallet",false
+521,ORD-20251504,2025-01-26,CUST-263,Small Business,"South","Apparel","Activewear",1,74.22,15,19.64,"Digital Wallet",false
+522,ORD-20251505,2025-11-06,CUST-199,Consumer,"East","Apparel","Activewear",2,78.85,10,16.24,"Card",false
+523,ORD-20251506,2025-11-25,CUST-259,Small Business,"West","Accessories","Travel Packs",1,96.46,10,14.17,"Digital Wallet",false
+524,ORD-20251507,2025-03-10,CUST-205,Consumer,"South","Accessories","Travel Packs",1,61.65,25,17.65,"Bank Transfer",false
+525,ORD-20251508,2025-03-15,CUST-147,Corporate,"East","Electronics","Smart Peripherals",2,45.76,0,14.84,"Bank Transfer",false
+526,ORD-20251509,2025-08-25,CUST-142,Small Business,"South","Electronics","Wireless Audio",3,121.84,15,24.42,"Digital Wallet",false
+527,ORD-20251510,2025-01-22,CUST-288,Corporate,"East","Apparel","Outerwear",3,9999.99,0,19.25,"Bank Transfer",false
+528,ORD-20251511,2025-03-09,CUST-121,Corporate,"East","Accessories","Laptop Sleeves",1,49.76,10,15.6,"Digital Wallet",false
+529,ORD-20251512,2025-07-01,CUST-166,Consumer,"East","Accessories","USB-C Hubs",3,64.91,15,17.93,"Digital Wallet",false
+530,ORD-20251513,2025-02-20,CUST-161,Small Business,"South","Electronics","Wireless Audio",1,161.35,25,20.71,"Digital Wallet",false
+531,ORD-20251514,2025-12-16,CUST-290,Consumer,"North","Apparel","Activewear",2,55.75,10,18.18,"Digital Wallet",true
+532,ORD-20251515,2025-04-10,CUST-232,Consumer,"West","Home & Office","Desk Lighting",2,71.13,0,16.78,"Card",false
+533,ORD-20251498,2025-07-22,CUST-224,Corporate,"West","Accessories","Travel Packs",1,73.24,0,,"Digital Wallet",false
+534,ORD-20251516,2025-02-27,CUST-290,Corporate,"East","Electronics","Smart Peripherals",3,78.27,0,18.49,"Digital Wallet",false
+535,ORD-20251517,2025-08-01,CUST-144,Consumer,"West","Home & Office","Standing Desks",1,553.92,10,14.94,"Card",false
+536,ORD-20251518,2025-09-14,CUST-237,Consumer,"North","Electronics","Monitors & Displays",3,545.3,15,19.82,"Digital Wallet",false
+537,ORD-20251519,2025-10-18,CUST-279,Consumer,"South","Home & Office","Ergonomic Seating",1,270.27,10,18.71,"Bank Transfer",false
+538,ORD-20251520,2025-11-03,CUST-102,Corporate,"West","Electronics","Wireless Audio",2,197,10,17.47,"Card",false
+539,ORD-20251521,2025-02-06,CUST-203,Corporate,"East","Accessories","Travel Packs",1,122.28,10,12.9,"Bank Transfer",false
+540,ORD-20251522,2025-08-26,CUST-139,Consumer,"North","Accessories","USB-C Hubs",3,35.12,15,18.12,"Bank Transfer",false
+541,ORD-20251523,2025-10-08,CUST-187,Consumer,"North","Apparel","Outerwear",2,151.48,0,16.64,"Digital Wallet",false
+542,ORD-20251524,11/03/2025,CUST-277,Consumer,"North","Accessories","USB-C Hubs",1,57.44,0,12.15,"Card",false
+543,ORD-20251525,2025-12-09,CUST-255,Corporate,"West","Accessories","Laptop Sleeves",1,59.07,10,13.92,"Card",false
+544,ORD-20251526,2025-04-03,CUST-181,Consumer,"NORTH ","Electronics","Monitors & Displays",3,554.4,10,17.51,"Bank Transfer",false
+545,ORD-20251527,2025-07-17,CUST-132,,"East","Electronics","Smart Peripherals",2,110.31,0,17.62,"Digital Wallet",false
+546,ORD-20251528,2025-11-20,CUST-212,Corporate,"South","Accessories","Travel Packs",4,99.12,25,26.2,"Card",false
+547,ORD-20251529,2025-10-14,CUST-276,Small Business,"East","Electronics","Wireless Audio",1,127.37,15,12.26,"Bank Transfer",false
+548,ORD-20251530,2025-02-19,CUST-107,Consumer,"West","Apparel","Footwear",2,151.55,10,17.1,"Card",false
+549,ORD-20251531,2025-04-20,CUST-199,Consumer,"South","Electronics","Wireless Audio",2,141.36,25,22.64,"Cash on Delivery",false
+550,ORD-20251532,2025-02-05,CUST-203,Corporate,"South","Accessories","Travel Packs",1,80.65,15,19.28,"Cash on Delivery",true
+551,ORD-20251533,2025-01-23,CUST-101,Consumer,"South","Accessories","USB-C Hubs",1,33.2,10,19.59,"Bank Transfer",false
+552,ORD-20251534,2025-04-18,CUST-234,Consumer,"West","Home & Office","Desk Lighting",2,98.15,10,17.48,"Bank Transfer",false
+553,ORD-20251535,2025-01-20,CUST-144,Corporate,"North","Apparel","Footwear",4,78.57,15,22.99,"Card",false
+554,ORD-20251536,2025-05-01,CUST-174,Consumer,"North","Home & Office","Standing Desks",2,513.86,0,17.48,"Digital Wallet",false
+555,ORD-20251537,2025-09-15,CUST-290,Corporate,"South","Apparel","Outerwear",2,80.63,25,22.54,"Bank Transfer",true
+556,ORD-20251538,2025-11-11,CUST-132,Consumer,"West","Accessories","USB-C Hubs",1,42.44,20,15.88,"Bank Transfer",false
+557,ORD-20251539,2025-05-16,CUST-240,Small Business,"North","Electronics","Wireless Audio",3,89.62,0,17.47,"Digital Wallet",false
+558,ORD-20251540,2025-01-08,CUST-229,Small Business,"North","Electronics","Wireless Audio",2,139.84,0,16.19,"Bank Transfer",false
+559,ORD-20251541,2025-11-09,CUST-267,Corporate,"North","Accessories","Laptop Sleeves",1,38.19,20,13.28,"Digital Wallet",false
+560,ORD-20251542,2025-01-19,CUST-206,Corporate,"South","Electronics","Wireless Audio",3,129.84,15,23.14,"Bank Transfer",false
+561,ORD-20251524,11/03/2025,CUST-277,Consumer,"North","Accessories","USB-C Hubs",1,57.44,0,12.15,"Card",false
+562,ORD-20251543,2025-04-09,CUST-119,Consumer,"West","Accessories","USB-C Hubs",3,71.8,10,20.06,"Bank Transfer",false
+563,ORD-20251544,2025-09-13,CUST-181,Consumer,"East","Apparel","Footwear",3,88.28,0,18.21,"Digital Wallet",false
+564,ORD-20251545,2025-12-12,CUST-174,Consumer,"North","Home & Office","Desk Lighting",3,42.82,0,19.32,"Bank Transfer",true
+565,ORD-20251546,2025-06-08,CUST-263,Consumer,"East","Accessories","Laptop Sleeves",1,49.45,15,13.59,"Digital Wallet",false
+566,ORD-20251547,2025-08-21,CUST-258,Consumer,"West","Accessories","Travel Packs",2,109.16,10,15.34,"Bank Transfer",false
+567,ORD-20251548,2025-12-17,CUST-193,Consumer,"North","Electronics","Wireless Audio",2,188.46,0,15.27,"Card",false
+568,ORD-20251549,2025-07-10,CUST-211,Corporate,"East","Home & Office","Desk Lighting",5,54.1,0,24.7,"Digital Wallet",false
+569,ORD-20251550,2025-09-26,CUST-139,Consumer,"South","Electronics","Wireless Audio",3,209.13,25,23.4,"Cash on Delivery",false
+570,ORD-20251551,2025-12-08,CUST-251,Corporate,"West","Electronics","Wireless Audio",5,154.68,15,25.35,"Card",false
+571,ORD-20251552,2025-10-11,CUST-259,Corporate,"East","Electronics","Wireless Audio",3,202.9,0,20.41,"Card",false
+572,ORD-20251553,2025-09-14,CUST-230,Corporate,"West","Home & Office","Standing Desks",3,403.45,10,19.2,"Bank Transfer",false
+573,ORD-20251554,2025-05-13,CUST-130,Corporate,"South","Accessories","Travel Packs",3,55.9,15,23.9,"Cash on Delivery",false
+574,ORD-20251555,2025-02-10,CUST-203,Corporate,"East","Home & Office","Ergonomic Seating",2,419.48,0,14.72,"Card",false
+575,ORD-20251556,2025-10-16,CUST-247,Corporate,"East","Accessories","USB-C Hubs",5,75.01,,21.8,"Bank Transfer",false
+576,ORD-20251557,2025-06-28,CUST-131,Small Business,"East","Apparel","Activewear",3,63.72,0,17.09,"Digital Wallet",false
+577,ORD-20251558,2025-02-17,CUST-110,Consumer,"East","Home & Office","Ergonomic Seating",2,376.25,15,16.09,"Digital Wallet",false
+578,ORD-20251559,2025-08-28,CUST-242,Consumer,"West","Electronics","Wireless Audio",1,140.98,0,12.91,"Bank Transfer",false
+579,ORD-20251560,2025-12-15,CUST-205,Corporate,"South","Accessories","Laptop Sleeves",2,54.93,10,20.82,"Digital Wallet",false
+580,ORD-20251561,26/02/2025,CUST-252,Corporate,"West","Home & Office","Desk Lighting",4,108.97,0,22.24,"Bank Transfer",false
+581,ORD-20251562,2025-03-05,CUST-198,Corporate,"East","Home & Office","Standing Desks",3,604.06,15,20.52,"Card",false
+582,ORD-20251563,2025-07-18,CUST-192,Consumer,"East","Electronics","Smart Peripherals",3,150.86,0,19.05,"Bank Transfer",false
+583,ORD-20251564,2025-04-21,CUST-239,Corporate,"South","Apparel","Outerwear",4,151.55,10,26.19,"Digital Wallet",false
+584,ORD-20251565,2025-12-12,CUST-229,Corporate,"West","Accessories","USB-C Hubs",2,83.3,0,14.65,"Digital Wallet",false
+585,ORD-20251566,2025-10-04,CUST-184,Consumer,"South","Accessories","Laptop Sleeves",3,58.27,25,25.4,"Digital Wallet",false
+586,ORD-20251567,2025-07-14,CUST-269,Corporate,"West","Electronics","Monitors & Displays",3,385.61,0,20.31,"Digital Wallet",false
+587,ORD-20251548,2025-12-17,CUST-193,Consumer,"North","Electronics","Wireless Audio",2,188.46,0,15.27,"Card",false
+588,ORD-20251568,2025-09-11,CUST-206,Consumer,"North","Electronics","Monitors & Displays",2,536.17,0,14.72,"Digital Wallet",false
+589,ORD-20251569,2025-11-02,CUST-226,Consumer," west ","Accessories","USB-C Hubs",3,62.66,10,18.43,"Bank Transfer",false
+590,ORD-20251570,2025-11-10,CUST-198,Consumer,"West","Apparel","Outerwear",3,163.07,10,18.17,"Digital Wallet",false
+591,ORD-20251571,2025-11-12,CUST-200,Consumer,"South","Electronics","Smart Peripherals",3,103.47,15,23.24,"Cash on Delivery",false
+592,ORD-20251572,2025-06-05,CUST-139,Small Business,"North","Home & Office","Desk Lighting",3,95.35,15,20.27,"Bank Transfer",false
+593,ORD-20251573,2025-05-27,CUST-153,Consumer,"West","Apparel","Activewear",2,70.26,0,15.69,"Card",false
+594,ORD-20251574,2025-10-04,CUST-212,Consumer,"East","Electronics","Wireless Audio",1,122.55,0,15.13,"Bank Transfer",false
+595,ORD-20251575,2025-06-02,CUST-129,Corporate,"West","Electronics","Smart Peripherals",4,155.48,0,20.83,"Bank Transfer",false
+596,ORD-20251576,2025-03-19,CUST-230,Small Business,"West","Apparel","Activewear",1,57.99,10,15.19,"Card",false
+597,ORD-20251577,2025-01-15,CUST-165,Consumer,"South","Home & Office","Ergonomic Seating",1,265.62,10,17.33,"Bank Transfer",false
+598,ORD-20251578,2025-05-08,CUST-136,Consumer,"West","Electronics","Wireless Audio",3,221.08,0,18.62,"Bank Transfer",false
+599,ORD-20251579,2025-11-22,CUST-293,Small Business,"West","Electronics","Monitors & Displays",3,513.48,20,20.24,"Card",false
+600,ORD-20251580,2025-02-18,CUST-265,Corporate,"South","Electronics","Wireless Audio",4,114.47,25,27.77,"Cash on Delivery",true
